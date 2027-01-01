@@ -1,0 +1,425 @@
+[
+ {
+  "id": "m001",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Nos nouveautés",
+  "date": "2026-01-01",
+  "suivi": false
+ },
+ {
+  "id": "m002",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "-20 % ce week-end",
+  "date": "2026-02-08",
+  "suivi": false
+ },
+ {
+  "id": "m003",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Dernière chance",
+  "date": "2026-03-15",
+  "suivi": false
+ },
+ {
+  "id": "m004",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Nos nouveautés",
+  "date": "2026-04-22",
+  "suivi": false
+ },
+ {
+  "id": "m005",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "-20 % ce week-end",
+  "date": "2026-05-01",
+  "suivi": false
+ },
+ {
+  "id": "m006",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Dernière chance",
+  "date": "2026-06-08",
+  "suivi": false
+ },
+ {
+  "id": "m007",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Nos nouveautés",
+  "date": "2026-07-15",
+  "suivi": false
+ },
+ {
+  "id": "m008",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "-20 % ce week-end",
+  "date": "2026-08-22",
+  "suivi": false
+ },
+ {
+  "id": "m009",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Dernière chance",
+  "date": "2026-09-01",
+  "suivi": false
+ },
+ {
+  "id": "m010",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Nos nouveautés",
+  "date": "2026-10-08",
+  "suivi": false
+ },
+ {
+  "id": "m011",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "-20 % ce week-end",
+  "date": "2026-11-15",
+  "suivi": false
+ },
+ {
+  "id": "m012",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Dernière chance",
+  "date": "2026-12-22",
+  "suivi": false
+ },
+ {
+  "id": "m013",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Nos nouveautés",
+  "date": "2026-01-01",
+  "suivi": false
+ },
+ {
+  "id": "m014",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "-20 % ce week-end",
+  "date": "2026-02-08",
+  "suivi": false
+ },
+ {
+  "id": "m015",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Dernière chance",
+  "date": "2026-03-15",
+  "suivi": false
+ },
+ {
+  "id": "m016",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Nos nouveautés",
+  "date": "2026-04-22",
+  "suivi": false
+ },
+ {
+  "id": "m017",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "-20 % ce week-end",
+  "date": "2026-05-01",
+  "suivi": false
+ },
+ {
+  "id": "m018",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Dernière chance",
+  "date": "2026-06-08",
+  "suivi": false
+ },
+ {
+  "id": "m019",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Nos nouveautés",
+  "date": "2026-07-15",
+  "suivi": false
+ },
+ {
+  "id": "m020",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "-20 % ce week-end",
+  "date": "2026-08-22",
+  "suivi": false
+ },
+ {
+  "id": "m021",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Dernière chance",
+  "date": "2026-09-01",
+  "suivi": false
+ },
+ {
+  "id": "m022",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Nos nouveautés",
+  "date": "2026-10-08",
+  "suivi": false
+ },
+ {
+  "id": "m023",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "-20 % ce week-end",
+  "date": "2026-11-15",
+  "suivi": false
+ },
+ {
+  "id": "m024",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Dernière chance",
+  "date": "2026-12-22",
+  "suivi": false
+ },
+ {
+  "id": "m025",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Votre facture de mars",
+  "date": "2026-01-01",
+  "suivi": false
+ },
+ {
+  "id": "m026",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Confirmation de commande",
+  "date": "2026-02-08",
+  "suivi": false
+ },
+ {
+  "id": "m027",
+  "dossier": "reception",
+  "adresse": "news@boutique.example",
+  "nom": "Boutique Exemple",
+  "objet": "Le mail que je garde",
+  "date": "2026-01-01",
+  "suivi": true
+ },
+ {
+  "id": "m028",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "La lettre de la semaine",
+  "date": "2026-01-01",
+  "suivi": false
+ },
+ {
+  "id": "m029",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "À lire ce matin",
+  "date": "2026-02-08",
+  "suivi": false
+ },
+ {
+  "id": "m030",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "La lettre de la semaine",
+  "date": "2026-03-15",
+  "suivi": false
+ },
+ {
+  "id": "m031",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "À lire ce matin",
+  "date": "2026-04-22",
+  "suivi": false
+ },
+ {
+  "id": "m032",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "La lettre de la semaine",
+  "date": "2026-05-01",
+  "suivi": false
+ },
+ {
+  "id": "m033",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "À lire ce matin",
+  "date": "2026-06-08",
+  "suivi": false
+ },
+ {
+  "id": "m034",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "La lettre de la semaine",
+  "date": "2026-07-15",
+  "suivi": false
+ },
+ {
+  "id": "m035",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "À lire ce matin",
+  "date": "2026-08-22",
+  "suivi": false
+ },
+ {
+  "id": "m036",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "La lettre de la semaine",
+  "date": "2026-09-01",
+  "suivi": false
+ },
+ {
+  "id": "m037",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "À lire ce matin",
+  "date": "2026-10-08",
+  "suivi": false
+ },
+ {
+  "id": "m038",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "La lettre de la semaine",
+  "date": "2026-11-15",
+  "suivi": false
+ },
+ {
+  "id": "m039",
+  "dossier": "reception",
+  "adresse": "hebdo@journal.example",
+  "nom": "Le Journal Exemple",
+  "objet": "À lire ce matin",
+  "date": "2026-12-22",
+  "suivi": false
+ },
+ {
+  "id": "m040",
+  "dossier": "reception",
+  "adresse": "amie@messagerie.example",
+  "nom": "Une amie",
+  "objet": "Photos",
+  "date": "2026-01-01",
+  "suivi": false
+ },
+ {
+  "id": "m041",
+  "dossier": "reception",
+  "adresse": "amie@messagerie.example",
+  "nom": "Une amie",
+  "objet": "Samedi ?",
+  "date": "2026-02-08",
+  "suivi": false
+ },
+ {
+  "id": "m042",
+  "dossier": "reception",
+  "adresse": "amie@messagerie.example",
+  "nom": "Une amie",
+  "objet": "Photos",
+  "date": "2026-03-15",
+  "suivi": false
+ },
+ {
+  "id": "m043",
+  "dossier": "reception",
+  "adresse": "amie@messagerie.example",
+  "nom": "Une amie",
+  "objet": "Samedi ?",
+  "date": "2026-04-22",
+  "suivi": false
+ },
+ {
+  "id": "m044",
+  "dossier": "reception",
+  "adresse": "amie@messagerie.example",
+  "nom": "Une amie",
+  "objet": "Photos",
+  "date": "2026-05-01",
+  "suivi": false
+ },
+ {
+  "id": "m045",
+  "dossier": "indesirables",
+  "adresse": "loterie@piege.example",
+  "nom": "Vous avez gagné",
+  "objet": "Réclamez votre gain",
+  "date": "2026-01-01",
+  "suivi": false
+ },
+ {
+  "id": "m046",
+  "dossier": "indesirables",
+  "adresse": "loterie@piege.example",
+  "nom": "Vous avez gagné",
+  "objet": "Réclamez votre gain",
+  "date": "2026-02-08",
+  "suivi": false
+ },
+ {
+  "id": "m047",
+  "dossier": "indesirables",
+  "adresse": "loterie@piege.example",
+  "nom": "Vous avez gagné",
+  "objet": "Réclamez votre gain",
+  "date": "2026-03-15",
+  "suivi": false
+ }
+]

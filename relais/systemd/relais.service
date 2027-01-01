@@ -1,0 +1,43 @@
+# Remplacer AGENT par le nom de l'utilisateur de l'agent, et ADRESSE_PUBLIQUE par celle du serveur.
+[Unit]
+Description=Mission Claude Code confiée par l'agent
+After=network-online.target
+StartLimitIntervalSec=60
+StartLimitBurst=10
+
+[Service]
+Type=oneshot
+User=relais
+Group=relais
+UMask=0000
+ExecStart=/usr/bin/python3 -I /opt/relais/lanceur.py
+TimeoutStartSec=2100
+
+# Fichier root en 600, lu par systemd seulement : l'agent ne peut pas l'ouvrir
+EnvironmentFile=/etc/relais/jeton.env
+Environment=HOME=/var/lib/relais
+Environment=RELAIS_SOURCE=/home/AGENT/missions
+
+# Le service ne voit que le dossier des missions
+BindPaths=/home/AGENT/missions:/srv/missions
+ProtectHome=tmpfs
+ProtectSystem=strict
+ReadWritePaths=/srv/missions /var/lib/missions /var/lib/relais
+InaccessiblePaths=-/etc/relais
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectProc=invisible
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+RestrictSUIDSGID=yes
+
+# Internet oui, services internes et réseaux privés non
+IPAddressAllow=127.0.0.53 127.0.0.54
+IPAddressDeny=localhost link-local multicast 10.0.0.0/8 172.16.0.0/12 192.168.0.0/16 100.64.0.0/10 fc00::/7 ADRESSE_PUBLIQUE
+
+MemoryMax=2500M
+CPUQuota=150%
+TasksMax=300

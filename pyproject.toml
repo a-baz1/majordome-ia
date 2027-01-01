@@ -1,0 +1,19 @@
+[project]
+name = "majordome-ia"
+version = "0.1.0"
+description = "Des briques pour donner un vrai rôle à un agent IA personnel sans lui faire confiance aveuglément"
+readme = "README.md"
+license = "Unlicense"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+claude = ["anthropic"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["regard_croise", "menage_mails"]

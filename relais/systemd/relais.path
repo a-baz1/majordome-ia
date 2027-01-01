@@ -1,0 +1,9 @@
+[Unit]
+Description=Surveille les missions déposées par l'agent
+
+[Path]
+PathExistsGlob=/home/AGENT/missions/*.pret
+Unit=relais.service
+
+[Install]
+WantedBy=multi-user.target
